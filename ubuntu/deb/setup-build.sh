@@ -102,7 +102,7 @@ VENV_DIR="$VENV_TARGET"
 . \$VENV_DIR/bin/activate && pip "\$@"
 
 EOF
-chmod 755 "$WORKDIR/debian/vp"
+chmod 755 "$WORKDIR/debian/vpip"
 
 
 cat > "$WORKDIR/debian/postinst" <<EOF
